@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="music.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <section id="navbar">
+        <img src="./assets/logo.png" alt="logo" width="150px" height="100px">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">Library</a>
+            <a href="#services">Premium</a>
+            <a href="#myproject">Create</a> 
+        </nav>
+        <button id="loginbutton">Login</button>
+    </section>
+    <section id="top5songs">
+        <div id="top1">
+            <img src="./assets/top1.jpeg" alt="hero" id="topsongs">
+            <p id="songname">kangal Edho</p>
+            <p id="singer">Siddha</p>
+        </div>
+        <div id="top2">
+            <img src="./assets/top2.jpeg" alt="hero" id="topsongs">
+            <p id="songname">Oorum Blood</p>
+            <p id="singer">Siddha</p>
+        </div>
+        <div id="top3">
+            <img src="./assets/top3.jpeg" alt="hero" id="topsongs">
+            <p id="songname">Singari enam...</p>
+            <p id="singer">Siddha</p>
+        </div>
+        <div id="top4">
+            <img src="./assets/top4.jpeg" alt="hero" id="topsongs">
+            <p id="songname">Thangapoovey</p>
+            <p id="singer">Siddha</p>
+        </div>
+        <div id="top5">
+            <img src="./assets/top5.jpeg" alt="hero" id="topsongs">
+            <p id="songname">Power house</p>
+            <p id="singer">Siddha</p>
+        </div>
+    </section>
+    <section id="songsmain">
+        <p style="font-size: larger; margin-bottom: 20px;">Trending</p>
+        <div id="songsmainbottom">
+            <div id="songlist">
+                <div id="songcardselected">
+                    <img src="./assets/top5.jpeg" id="songlistimg">
+                    <div id="songnameandtime">
+                        <p id="songlistname">Power house...</p>
+                        <p id="time">03:28</p>
+                    </div>
+                    <i class="fa-solid fa-heart heart-icon"></i>
+                </div>
+                <div id="songcard">
+                    <img src="./assets/top3.jpeg" id="songlistimg">
+                    <div id="songnameandtime">
+                        <p id="songlistname">Singari Enna...</p>
+                        <p id="time">02:59</p>
+                    </div>
+                    <i class="fa-solid fa-heart heart-icon"></i>
+                </div>
+                <p style="text-align: center; color: rgb(57, 224, 94);">View More...</p>
+            </div>
+            <div id="currentsong">
+                <div id="playingtrackimg">
+                    <img src="./assets/top5.jpeg" id="currentsongimg">
+                    <div id="playingtrackdetails">
+                        <p style="color: rgb(18, 206, 58); font-size: larger; font-weight: 600;">Power house</p>
+                        <p>Anirudh</p>
+                        <p>coolie</p>
+                    </div>
+                </div>
+                <div id="playingtrack">
+                    <p>01:34</p>
+                    <i class="fa-solid fa-play play-icon"></i>
+                    <input type="range" name="currentsongtrack" id="song-range" value="40" disabled>
+                    <p>03:34</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
